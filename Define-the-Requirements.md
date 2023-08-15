@@ -1,0 +1,1 @@
+Determine the specific features and functionalities your app should have, such as audio recording, speech-to-text conversion, user management, and text storage.
